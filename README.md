@@ -20,6 +20,7 @@
 - Verdict: **fail** - AUROC below 0.6
 - AUROC: **0.1989** (reference: 0.5)
 - Training loss, first 10 % -> last 10 % of steps: 0.01742 -> 0.00052
+- Re-check with 10x training steps: **fail** - AUROC = 0.2599 (reference 0.5)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
